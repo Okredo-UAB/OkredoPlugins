@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "okredo": {
+      "type": "http",
+      "url": "https://okredo.com/mcp"
+    }
+  }
+}

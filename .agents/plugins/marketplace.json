@@ -1,0 +1,20 @@
+{
+  "name": "okredo",
+  "interface": {
+    "displayName": "Okredo"
+  },
+  "plugins": [
+    {
+      "name": "okredo",
+      "source": {
+        "source": "local",
+        "path": "./codex/okredo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
