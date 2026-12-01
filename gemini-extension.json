@@ -1,0 +1,20 @@
+{
+  "name": "okredo",
+  "version": "1.2.0",
+  "description": "Company data from Okredo in chat, by name or registration code: a company's registry details (status, legal form, address, main activity, registration dates, VAT) and its financial indicators for the last five years, in Lithuania, Latvia, Estonia, the United Kingdom and Poland. Requires signing in with an Okredo account.",
+  "mcpServers": {
+    "okredo": {
+      "httpUrl": "https://okredo.com/mcp",
+      "oauth": {
+        "enabled": true,
+        "clientId": "okredo-mcp-gemini-cli",
+        "scopes": [
+          "openid",
+          "mcp",
+          "offline_access"
+        ]
+      }
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

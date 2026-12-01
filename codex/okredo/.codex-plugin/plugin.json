@@ -1,23 +1,34 @@
 {
   "name": "okredo",
-  "version": "1.1.0",
-  "description": "Company data from Okredo in chat, by registration code: a company's registry details (status, legal form, address, main activity, registration dates, VAT) and its financial indicators for the last five years, in Lithuania, Latvia, Estonia, the United Kingdom and Poland. Requires signing in with an Okredo account.",
+  "version": "1.2.0",
+  "description": "Company data from Okredo in chat, by name or registration code: a company's registry details (status, legal form, address, main activity, registration dates, VAT) and its financial indicators for the last five years, in Lithuania, Latvia, Estonia, the United Kingdom and Poland. Requires signing in with an Okredo account.",
   "author": {
     "name": "Okredo",
     "url": "https://okredo.com"
   },
   "homepage": "https://okredo.com",
-  "keywords": ["okredo", "companies", "company-data", "company-register", "mcp"],
+  "keywords": [
+    "okredo",
+    "companies",
+    "company-data",
+    "company-register",
+    "mcp"
+  ],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Okredo",
     "shortDescription": "Look up company data from Okredo",
-    "longDescription": "Read a company's public registry card and its financial indicators for the last five years from Okredo by its registration code, for Lithuania, Latvia, Estonia, the United Kingdom and Poland: status, legal form, address, main activity, registration dates, VAT details, and figures such as turnover, profit, assets and equity with their yearly change. Free data for signed-in Okredo users.",
+    "longDescription": "Find a company by name and read its public registry card and its financial indicators for the last five years from Okredo, for Lithuania, Latvia, Estonia, the United Kingdom and Poland: status, legal form, address, main activity, registration dates, VAT details, and figures such as turnover, profit, assets and equity with their yearly change. Free data for signed-in Okredo users.",
     "developerName": "Okredo",
     "category": "Productivity",
-    "capabilities": ["Read company registry data", "Read company financials"],
+    "capabilities": [
+      "Read company registry data",
+      "Read company financials"
+    ],
     "websiteURL": "https://okredo.com",
-    "defaultPrompt": ["Summarize the registry details of the Lithuanian company with code 304106783."]
+    "defaultPrompt": [
+      "Find UAB Okredo in Lithuania and summarize its registry details and finances."
+    ]
   }
 }

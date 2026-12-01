@@ -10,7 +10,7 @@
     {
       "name": "okredo",
       "source": "./claude/okredo",
-      "description": "Company data from Okredo in chat, by registration code: a company's registry details (status, legal form, address, main activity, registration dates, VAT) and its financial indicators for the last five years, in Lithuania, Latvia, Estonia, the United Kingdom and Poland. Requires signing in with an Okredo account."
+      "description": "Company data from Okredo in chat, by name or registration code: a company's registry details (status, legal form, address, main activity, registration dates, VAT) and its financial indicators for the last five years, in Lithuania, Latvia, Estonia, the United Kingdom and Poland. Requires signing in with an Okredo account."
     }
   ]
 }
